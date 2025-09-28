@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <!-- Cat body -->
+  <ellipse cx="150" cy="200" rx="70" ry="60" fill="#ff8c42" stroke="#e67e22" stroke-width="3"/>
+
+  <!-- Cat head -->
+  <circle cx="150" cy="120" r="50" fill="#ff8c42" stroke="#e67e22" stroke-width="3"/>
+
+  <!-- Cat ears -->
+  <polygon points="120,80 130,50 140,80" fill="#ff8c42" stroke="#e67e22" stroke-width="2"/>
+  <polygon points="160,80 170,50 180,80" fill="#ff8c42" stroke="#e67e22" stroke-width="2"/>
+  <polygon points="122,75 128,60 135,75" fill="#ff6b9d"/>
+  <polygon points="165,75 172,60 178,75" fill="#ff6b9d"/>
+
+  <!-- Cat eyes -->
+  <ellipse cx="135" cy="110" rx="8" ry="12" fill="#2c3e50"/>
+  <ellipse cx="165" cy="110" rx="8" ry="12" fill="#2c3e50"/>
+  <ellipse cx="137" cy="107" rx="3" ry="4" fill="white"/>
+  <ellipse cx="167" cy="107" rx="3" ry="4" fill="white"/>
+
+  <!-- Cat nose -->
+  <polygon points="150,125 145,130 155,130" fill="#ff6b9d"/>
+
+  <!-- Cat mouth -->
+  <path d="M 150 135 Q 140 145 130 140" stroke="#2c3e50" stroke-width="3" fill="none"/>
+  <path d="M 150 135 Q 160 145 170 140" stroke="#2c3e50" stroke-width="3" fill="none"/>
+
+  <!-- Cat whiskers -->
+  <line x1="110" y1="115" x2="90" y2="110" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="110" y1="125" x2="90" y2="125" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="110" y1="135" x2="90" y2="130" stroke="#2c3e50" stroke-width="2"/>
+
+  <line x1="190" y1="115" x2="210" y2="110" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="190" y1="125" x2="210" y2="125" stroke="#2c3e50" stroke-width="2"/>
+  <line x1="190" y1="135" x2="210" y2="130" stroke="#2c3e50" stroke-width="2"/>
+
+  <!-- Cat legs -->
+  <ellipse cx="120" cy="245" rx="12" ry="25" fill="#ff8c42" stroke="#e67e22" stroke-width="2"/>
+  <ellipse cx="145" cy="245" rx="12" ry="25" fill="#ff8c42" stroke="#e67e22" stroke-width="2"/>
+  <ellipse cx="155" cy="245" rx="12" ry="25" fill="#ff8c42" stroke="#e67e22" stroke-width="2"/>
+  <ellipse cx="180" cy="245" rx="12" ry="25" fill="#ff8c42" stroke="#e67e22" stroke-width="2"/>
+
+  <!-- Cat paws -->
+  <circle cx="120" cy="265" r="8" fill="#e67e22"/>
+  <circle cx="145" cy="265" r="8" fill="#e67e22"/>
+  <circle cx="155" cy="265" r="8" fill="#e67e22"/>
+  <circle cx="180" cy="265" r="8" fill="#e67e22"/>
+
+  <!-- Cat tail -->
+  <path d="M 85 180 Q 60 160 70 120 Q 80 90 110 100" stroke="#ff8c42" stroke-width="15" fill="none"/>
+
+  <!-- Cat belly pattern -->
+  <ellipse cx="150" cy="200" rx="35" ry="30" fill="#ffe66d" opacity="0.7"/>
+
+  <!-- Cat stripes -->
+  <path d="M 130 90 Q 150 85 170 90" stroke="#e67e22" stroke-width="3" fill="none"/>
+  <path d="M 125 100 Q 150 95 175 100" stroke="#e67e22" stroke-width="3" fill="none"/>
+  <path d="M 120 170 Q 150 165 180 170" stroke="#e67e22" stroke-width="3" fill="none"/>
+  <path d="M 115 190 Q 150 185 185 190" stroke="#e67e22" stroke-width="3" fill="none"/>
+</svg>
